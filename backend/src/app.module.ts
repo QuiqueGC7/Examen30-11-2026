@@ -4,6 +4,9 @@ import { TypeOrmModule } from "@nestjs/typeorm";
 import { resolve } from "node:path";
 import { ProyeccionModule } from "./proyeccion/proyeccion.module";
 import { SaludController } from "./salud.controller";
+import { CineModule } from './cine/cine.module';
+import { PublicacionModule } from './publicacion/publicacion.module';
+import { IncidenciaModule } from './incidencia/incidencia.module';
 
 @Module({
   imports: [
@@ -25,6 +28,9 @@ import { SaludController } from "./salud.controller";
       }),
     }),
     ProyeccionModule,
+    CineModule,
+    PublicacionModule,
+    IncidenciaModule,
   ],
   controllers: [SaludController],
 })
